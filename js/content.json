@@ -72,6 +72,11 @@
       "title": "Car Wash"
     }
   ],
-  "sponsorFlyer": null,
+  "sponsorFlyer": {
+    "image": "assets/content/sponsors/sponsor-flyer-43bb2f1d.jpg",
+    "images": [
+      "assets/content/sponsors/sponsor-flyer-43bb2f1d.jpg"
+    ]
+  },
   "sponsors": []
 }
